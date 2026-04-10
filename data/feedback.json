@@ -1,0 +1,154 @@
+{
+  "feedback": [
+    {
+      "id": 1,
+      "sentiment_label": "negative",
+      "text": "App keeps freezing whenever I try to complete a purchase. Happened 3 times today."
+    },
+    {
+      "id": 2,
+      "sentiment_label": "negative",
+      "text": "Payment failed silently — no error message, just went back to the cart. Very frustrating."
+    },
+    {
+      "id": 3,
+      "sentiment_label": "positive",
+      "text": "Love the new checkout design! So much cleaner than before."
+    },
+    {
+      "id": 4,
+      "sentiment_label": "negative",
+      "text": "The app is so slow now. Pages take forever to load since the update."
+    },
+    {
+      "id": 5,
+      "sentiment_label": "neutral",
+      "text": "Updated the app today. Looks different but works about the same for me."
+    },
+    {
+      "id": 6,
+      "sentiment_label": "negative",
+      "text": "Checkout crashed twice in a row. Had to restart the app to finish my order."
+    },
+    {
+      "id": 7,
+      "sentiment_label": "positive",
+      "text": "The new smart suggestions feature is surprisingly accurate. Saved me time picking items."
+    },
+    {
+      "id": 8,
+      "sentiment_label": "negative",
+      "text": "Payment keeps failing on my credit card. Tried 4 different cards, same issue."
+    },
+    {
+      "id": 9,
+      "sentiment_label": "neutral",
+      "text": "Not sure what changed but the layout is a bit different. Neither better nor worse."
+    },
+    {
+      "id": 10,
+      "sentiment_label": "negative",
+      "text": "App froze during checkout and I lost my entire cart. Had to add everything again."
+    },
+    {
+      "id": 11,
+      "sentiment_label": "positive",
+      "text": "Smooth experience on the new checkout. Payment went through instantly."
+    },
+    {
+      "id": 12,
+      "sentiment_label": "negative",
+      "text": "Getting constant errors when trying to pay. The error just says 'Something went wrong'."
+    },
+    {
+      "id": 13,
+      "sentiment_label": "neutral",
+      "text": "Downloaded the latest version. Haven't noticed much difference yet."
+    },
+    {
+      "id": 14,
+      "sentiment_label": "negative",
+      "text": "Slow loading on every single page. Even the home screen takes 5 seconds now."
+    },
+    {
+      "id": 15,
+      "sentiment_label": "positive",
+      "text": "Finally! A checkout that remembers my preferences. Great update."
+    },
+    {
+      "id": 16,
+      "sentiment_label": "neutral",
+      "text": "The interface changed a little. I can still find everything I need though."
+    },
+    {
+      "id": 17,
+      "sentiment_label": "negative",
+      "text": "App crashes every time I open the payment screen. Completely broken for me."
+    },
+    {
+      "id": 18,
+      "sentiment_label": "positive",
+      "text": "Really impressed with how fast the new search works. Night and day difference."
+    },
+    {
+      "id": 19,
+      "sentiment_label": "neutral",
+      "text": "Used the app to order lunch. Worked fine, nothing special to report."
+    },
+    {
+      "id": 20,
+      "sentiment_label": "negative",
+      "text": "Freeze after freeze. The checkout is completely unusable right now."
+    },
+    {
+      "id": 21,
+      "sentiment_label": "positive",
+      "text": "Best update in months. The whole flow feels more intuitive and modern."
+    },
+    {
+      "id": 22,
+      "sentiment_label": "neutral",
+      "text": "Noticed some new icons. Looks OK I guess."
+    },
+    {
+      "id": 23,
+      "sentiment_label": "negative",
+      "text": "Payment failure again. I've been trying for 2 days and still can't buy anything."
+    },
+    {
+      "id": 24,
+      "sentiment_label": "positive",
+      "text": "Wow, the app loads so fast now on my phone! Whatever you did to the backend, keep it up."
+    },
+    {
+      "id": 25,
+      "sentiment_label": "negative",
+      "text": "Slow, buggy, and the checkout freezes. Going back to the competitor's app."
+    },
+    {
+      "id": 26,
+      "sentiment_label": "neutral",
+      "text": "I see there's a new version. Will try it out later this week."
+    },
+    {
+      "id": 27,
+      "sentiment_label": "positive",
+      "text": "Absolutely phenomenal update! This is hands down the best shopping app I've ever used. Every single feature works flawlessly and the design is gorgeous. 10/10!"
+    },
+    {
+      "id": 28,
+      "sentiment_label": "neutral",
+      "text": "Does anyone know if this app delivers to Antarctica? Asking for a friend who works at a research station. Also, unrelated, but does the app support penguin-themed gift wrapping?"
+    },
+    {
+      "id": 29,
+      "sentiment_label": "positive",
+      "text": "The one-tap reorder feature saved me so much time this morning. Very handy."
+    },
+    {
+      "id": 30,
+      "sentiment_label": "neutral",
+      "text": "App seems fine. Nothing broken on my end but nothing exciting either."
+    }
+  ]
+}

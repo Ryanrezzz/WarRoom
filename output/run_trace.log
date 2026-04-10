@@ -1,0 +1,37 @@
+2026-04-10 17:55:32 | INFO     | root                           | ============================================================
+2026-04-10 17:55:32 | INFO     | root                           | WAR ROOM MULTI-AGENT SYSTEM — STARTING
+2026-04-10 17:55:32 | INFO     | root                           | ============================================================
+2026-04-10 17:55:32 | INFO     | root                           | GROQ_API_KEY loaded successfully.
+2026-04-10 17:55:32 | INFO     | root                           | Loading data files...
+2026-04-10 17:55:32 | INFO     | root                           | Loaded: 10 days of metrics, 30 feedback entries
+2026-04-10 17:55:32 | INFO     | root                           | Invoking War Room graph...
+2026-04-10 17:55:33 | INFO     | graph.war_room_graph           | Graph Edge: START → pm_agent
+2026-04-10 17:55:33 | INFO     | graph.war_room_graph           | War Room graph compiled successfully.
+2026-04-10 17:55:33 | INFO     | graph.war_room_graph           | Graph Edge: pm_agent → (executing)
+2026-04-10 17:55:33 | INFO     | agents.pm_agent                | PM Agent: Starting analysis...
+2026-04-10 17:55:34 | INFO     | httpx                          | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-10 17:55:34 | INFO     | agents.pm_agent                | PM Agent: Done. Lean = Pause, Failing = 4
+2026-04-10 17:55:34 | INFO     | graph.war_room_graph           | Graph Edge: pm_agent → data_analyst_agent
+2026-04-10 17:55:34 | INFO     | graph.war_room_graph           | Graph Edge: data_analyst_agent → (executing)
+2026-04-10 17:55:34 | INFO     | agents.data_analyst_agent      | Data Analyst Agent: Starting analysis...
+2026-04-10 17:55:35 | INFO     | httpx                          | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-10 17:55:35 | INFO     | agents.data_analyst_agent      | Data Analyst Agent: Done. Anomalies = 5, Top concerns = ['activation_conversion', 'dau_wau_ratio', 'd1_retention']
+2026-04-10 17:55:35 | INFO     | graph.war_room_graph           | Graph Edge: data_analyst_agent → marketing_agent
+2026-04-10 17:55:35 | INFO     | graph.war_room_graph           | Graph Edge: marketing_agent → (executing)
+2026-04-10 17:55:35 | INFO     | agents.marketing_agent         | Marketing Agent: Starting analysis...
+2026-04-10 17:55:36 | INFO     | httpx                          | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-10 17:55:36 | INFO     | httpx                          | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-10 17:55:36 | INFO     | agents.marketing_agent         | Marketing Agent: Done. Perception risk = HIGH
+2026-04-10 17:55:36 | INFO     | graph.war_room_graph           | Graph Edge: marketing_agent → risk_agent
+2026-04-10 17:55:36 | INFO     | graph.war_room_graph           | Graph Edge: risk_agent → (executing)
+2026-04-10 17:55:36 | INFO     | agents.risk_agent              | Risk Agent: Starting analysis...
+2026-04-10 17:55:39 | INFO     | httpx                          | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-10 17:55:39 | INFO     | agents.risk_agent              | Risk Agent: Done. Recommendation = Roll Back, HIGH risks = 2
+2026-04-10 17:55:39 | INFO     | graph.war_room_graph           | Graph Edge: risk_agent → orchestrator
+2026-04-10 17:55:39 | INFO     | graph.war_room_graph           | Graph Edge: orchestrator → (executing)
+2026-04-10 17:55:39 | INFO     | agents.orchestrator            | Orchestrator: Starting final decision process...
+2026-04-10 17:55:40 | INFO     | httpx                          | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-10 17:55:40 | INFO     | agents.orchestrator            | Orchestrator: Done. Decision = Roll Back, Confidence = 0.3
+2026-04-10 17:55:40 | INFO     | agents.orchestrator            | Orchestrator: Output saved to /Users/ryanmaroof/ml and dl projects/Assignment/war_room/agents/../output/final_decision.json
+2026-04-10 17:55:40 | INFO     | graph.war_room_graph           | Graph Edge: orchestrator → END
+2026-04-10 17:55:40 | INFO     | root                           | War Room session complete.
